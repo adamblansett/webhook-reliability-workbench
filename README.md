@@ -3,6 +3,8 @@
 > A local-first developer tool for capturing, inspecting, validating, replaying, and testing webhook integrations without relying on third-party webhook services.
 
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/@adamblansett/webhook-reliability-workbench.svg)](https://www.npmjs.com/package/@adamblansett/webhook-reliability-workbench)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-active-brightgreen)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.adamblansett/webhook-reliability-workbench)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue.svg)](https://www.typescriptlang.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
