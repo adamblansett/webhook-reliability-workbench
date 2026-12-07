@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adamblansett/webhook-reliability-workbench",
+  "description": "Local webhook capture, HMAC/Ed25519 verification, fuzzing, and replay workbench.",
+  "repository": {
+    "url": "https://github.com/adamblansett/webhook-reliability-workbench",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@adamblansett/webhook-reliability-workbench",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "--mcp"
+        }
+      ]
+    }
+  ]
+}

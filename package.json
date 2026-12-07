@@ -1,6 +1,10 @@
 {
-  "name": "webhook-reliability-workbench",
+  "name": "@adamblansett/webhook-reliability-workbench",
   "version": "0.2.0",
+  "mcpName": "io.github.adamblansett/webhook-reliability-workbench",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Local-first developer tool for capturing, inspecting, validating, replaying, and testing webhook integrations",
   "type": "module",
   "main": "./dist/index.js",
@@ -16,6 +20,8 @@
   },
   "files": [
     "dist",
+    "smithery.yaml",
+    "server.json",
     "README.md",
     "LICENSE"
   ],
