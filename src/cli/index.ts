@@ -11,12 +11,13 @@ import { createTriggerCommand } from './commands/trigger.js';
 import { createFuzzCommand } from './commands/fuzz.js';
 import { createTestSuiteCommand } from './commands/test-suite.js';
 import { ExitCode } from '../config/exit-codes.js';
+import { createMcpCommand, startMcpServer } from '../mcp.js';
 
 export function createProgram(): Command {
   const program = new Command('webhook-workbench');
 
   program
-    .version('0.1.0')
+    .version('0.2.0')
     .description(
       'Local-first developer tool for capturing, inspecting, validating, replaying, and testing webhook integrations',
     );
@@ -30,11 +31,16 @@ export function createProgram(): Command {
   program.addCommand(createTriggerCommand());
   program.addCommand(createFuzzCommand());
   program.addCommand(createTestSuiteCommand());
+  program.addCommand(createMcpCommand());
 
   return program;
 }
 
 export async function main(args: string[] = process.argv): Promise<void> {
+  if (args.includes('--mcp')) {
+    startMcpServer();
+    return;
+  }
   const program = createProgram();
   program.exitOverride();
 

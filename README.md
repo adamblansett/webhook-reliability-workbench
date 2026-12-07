@@ -82,6 +82,16 @@ npm run verify
 
 ---
 
+### Model Context Protocol (MCP) Stdio Server
+
+Run Webhook Reliability Workbench as a zero-dependency stdio MCP server exposing `verify_webhook_signature`, `generate_webhook_signature`, `validate_webhook_fixture`, and `list_stored_events`:
+
+```bash
+npx -y github:adamblansett/webhook-reliability-workbench#v0.2.0 --mcp
+```
+
+---
+
 ## CLI Reference
 
 The installed executable is named `webhook-workbench`.
