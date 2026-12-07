@@ -61,6 +61,10 @@
     "url": "https://github.com/adamblansett/webhook-reliability-workbench/issues"
   },
   "homepage": "https://github.com/adamblansett/webhook-reliability-workbench#readme",
+  "overrides": {
+    "cross-spawn": "^7.1.1",
+    "minimatch": "^11.0.10"
+  },
   "dependencies": {
     "commander": "^13.1.0",
     "picocolors": "^1.1.1",
