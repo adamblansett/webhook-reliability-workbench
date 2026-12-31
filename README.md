@@ -8,6 +8,9 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue.svg)](https://www.typescriptlang.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **Important Webhook Testing Disclaimer (Verify Replay Destinations):**
+> `webhook-reliability-workbench` is an open-source webhook capture, inspection, and replay tool provided **"as is"**, without warranty of any kind, under the MIT License. Verify HMAC signatures, secret redaction, and replay destination allowlists in staging before replaying events to avoid duplicate side effects or unintended external traffic.
+
 ---
 
 ## Overview
